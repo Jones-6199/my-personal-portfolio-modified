@@ -1,0 +1,79 @@
+{
+  "hash": "1db89502",
+  "configHash": "a1c0f352",
+  "lockfileHash": "cfcbfce4",
+  "browserHash": "e25cd4ef",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "2aac0255",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "d626e602",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "39128be5",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "3540498f",
+      "needsInterop": true
+    },
+    "@formspree/react": {
+      "src": "../../@formspree/react/dist/index.mjs",
+      "file": "@formspree_react.js",
+      "fileHash": "0b5baf34",
+      "needsInterop": false
+    },
+    "framer-motion": {
+      "src": "../../framer-motion/dist/es/index.mjs",
+      "file": "framer-motion.js",
+      "fileHash": "a274ace8",
+      "needsInterop": false
+    },
+    "lottie-react": {
+      "src": "../../lottie-react/build/index.es.js",
+      "file": "lottie-react.js",
+      "fileHash": "63460fb8",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "68c042a4",
+      "needsInterop": true
+    },
+    "react-lottie": {
+      "src": "../../react-lottie/dist/index.js",
+      "file": "react-lottie.js",
+      "fileHash": "a0f967cb",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-FTX46J5Z": {
+      "file": "chunk-FTX46J5Z.js"
+    },
+    "chunk-5OEL3WWE": {
+      "file": "chunk-5OEL3WWE.js"
+    },
+    "chunk-4J2J3CND": {
+      "file": "chunk-4J2J3CND.js"
+    },
+    "chunk-UXLT4LKY": {
+      "file": "chunk-UXLT4LKY.js"
+    },
+    "chunk-WGQ442SR": {
+      "file": "chunk-WGQ442SR.js"
+    }
+  }
+}
